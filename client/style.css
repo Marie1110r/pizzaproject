@@ -1,0 +1,32 @@
+body {
+    background-color: #faf7f2;
+}
+
+h1,
+.card-title {
+    color: #9c2f1f;
+}
+
+.card {
+    overflow: hidden;
+    border: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.detail-image {
+    width: 100%;
+    height: 100%;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.card-link,
+.back-link {
+    color: #9c2f1f;
+    font-weight: 600;
+}
